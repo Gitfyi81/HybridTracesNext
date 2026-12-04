@@ -1,0 +1,24 @@
+#city-story{inset:0;margin:0;padding:0;border:0;width:100%;height:100dvh;max-width:none;max-height:none;color:#fff6e9;background:#111c17;overflow:hidden}
+body:has(#city-story[open]){overflow:hidden}
+.story-scroll{height:100%;overflow-y:auto;overscroll-behavior:contain}
+.story-film{position:sticky;top:0;height:100%;overflow:hidden;isolation:isolate;pointer-events:none}
+.story-film::before,.story-film i{content:"";position:absolute;inset:0;background:var(--photo) center/cover no-repeat}
+.story-film::before{transform:scale(var(--zoom,1.03))}
+.story-film i:first-child{clip-path:inset(0 50% 0 0);transform:translateX(calc(-1 * var(--split,0%)))}
+.story-film i:last-child{clip-path:inset(0 0 0 50%);transform:translateX(var(--split,0%))}
+.story-film::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,#07130ff2,#07130f55 58%,transparent 90%),rgb(0 0 0 / var(--shade,.12))}
+.story-chapters{position:relative;margin-top:-100dvh}
+.story-chapters section{box-sizing:border-box;min-height:100dvh;display:flex;align-items:flex-start;justify-content:flex-end;flex-direction:column;padding:12vh 8vw}
+.story-slug{font:500 clamp(35px,9vw,140px)/1 Georgia,serif;letter-spacing:-.05em}
+.story-chapters h2,.story-chapters h3{font:500 clamp(36px,6vw,90px)/1.15 Georgia,serif;margin:12px 0}
+.story-chapters p{font-size:clamp(16px,1.7vw,24px);max-width:36em;line-height:1.7}
+#city-story button{border:1px solid #ffffff70;border-radius:99px;padding:10px 20px;font:inherit;cursor:pointer}
+.story-close{position:absolute;top:24px;right:5vw;color:white;background:#13271bd9}
+.story-plan{color:#192419;background:#e2f7ac}
+@media(prefers-reduced-motion:reduce){.story-film i{display:none}.story-film::before{transform:none}}
+
+.story-chapters section { padding-top: max(76px, 12vh); }
+.story-chapters p { margin-block: 0 16px; text-shadow: 0 1px 10px #000c; }
+.story-chapters .story-hint { font-size: 14px; color: #e2f7ac; }
+.story-advice { max-width: 42rem; padding: 13px 16px; margin: 0 0 20px; border-inline-start: 2px solid #e2f7ac; background: #101d17d9; }
+.story-advice p { margin: 4px 0 0; font-size: 16px; }

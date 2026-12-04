@@ -1,0 +1,104 @@
+*{box-sizing:border-box}body{margin:0;background:#121610;color:white;font-family:Inter,"Segoe UI","Microsoft YaHei",sans-serif}body>video,.shade{position:fixed;inset:0;width:100%;height:100%;object-fit:cover;pointer-events:none}.shade{background:linear-gradient(180deg,#090d0dc9,transparent 36%,#10131050 55%,#0d100eef)}.landing{position:relative;padding:24px 5vw 36px}.landing button{font:inherit;cursor:pointer;color:inherit;border:0}.landing header,.sectionTitle,.actions,.landing nav,.landing header strong{display:flex;align-items:center}.landing header{justify-content:space-between;position:sticky;top:12px;z-index:5}.landing header strong{gap:10px;font-size:20px;letter-spacing:-1px}.landing i{font-style:normal;background:#e5f8ac;color:#192418;border-radius:50%;width:36px;height:36px;display:grid;place-items:center;font-size:28px}.landing nav{position:absolute;left:50%;transform:translateX(-50%);background:#fcfcf6;border-radius:99px;padding:4px}.landing nav button{background:none;color:#666;padding:8px 20px;font-size:14px}.landing nav .active{background:#e3e5dc;color:#151915;border-radius:99px}.landing .explore,.actions button:nth-child(2){background:#20252399;border:1px solid #ffffff55;border-radius:99px;padding:10px 19px}.hero{min-height:max(450px,calc(76svh - 72px));padding:24px 0;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center}.overline,.sectionTitle small,.tile small{font:11px monospace;letter-spacing:2px}.overline{border:1px solid #ffffff60;background:#171c17a8;border-radius:30px;padding:8px 14px;display:flex;gap:9px;align-items:center}.overline span{background:#d6f7a2;width:7px;height:7px;border-radius:100%}h1{font:normal clamp(38px,7.5vw,124px)/1.1 "BubbledotICG-FinePos",monospace;letter-spacing:-.055em;margin:20px 0 12px;color:white;background:radial-gradient(circle,#fff 54%,transparent 64%) 0 0/3px 3px;background-clip:text;-webkit-text-fill-color:transparent}.hero h2{font-size:clamp(24px,2.7vw,43px);letter-spacing:.05em;margin:0}.hero p{color:#e0e1da;font-size:15px;margin:14px 0 25px}.actions{gap:12px}.actions button{padding:13px 25px;border-radius:40px;background:#e1f7aa;color:#182115;font-weight:600}.actions button:nth-child(2){color:white}.sectionTitle{gap:14px;margin-bottom:13px}.sectionTitle small{color:#b6bbb3}.sectionTitle button{margin-left:auto;background:none;font-size:13px}#strip{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}.tile{position:relative;isolation:isolate;overflow:hidden;height:clamp(120px,18vh,220px);text-align:left;border-radius:14px;background:#343a36;padding:16px;display:flex;justify-content:end;align-items:start;flex-direction:column}.tile img{position:absolute;z-index:-2;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .4s}.tile:before{content:'';position:absolute;inset:0;z-index:-1;background:linear-gradient(transparent,#000a)}.tile b{font-size:22px}.tile small{font-size:10px}.tile em{position:absolute;right:14px;bottom:17px;border:1px solid #fff8;border-radius:50%;padding:3px 7px;font-style:normal}@media(max-width:720px){.landing{padding:18px 5vw}.landing header{flex-wrap:wrap;row-gap:8px}.landing nav{position:static;transform:none;order:1;margin-inline:auto}.landing nav button{padding-inline:12px}.landing header strong{font-size:16px}.landing .explore{font-size:12px}.hero p{max-width:290px;line-height:1.8}.tile{padding:10px}.tile em{display:none}#strip{gap:8px}.tile{height:105px}.tile b{font-size:18px}.hero h1{font-size:10vw}}
+.brand-avatar{object-fit:cover;border-radius:50%;flex:none}
+#tripLibrary{box-sizing:border-box;width:min(640px,94vw);max-height:87dvh;border:0;border-radius:24px;padding:clamp(18px,4vw,32px);background:#D8ECFC;color:#20352d;font:16px/1.6 system-ui}#tripLibrary::backdrop{background:#10201cc9;backdrop-filter:blur(6px)}#tripLibrary header{display:flex;align-items:center;justify-content:space-between}#tripLibrary h2{margin:0}#tripLibrary button,.importTrip,.saveTrip{border:0;padding:8px 16px;border-radius:22px;cursor:pointer;background:#244235;color:white;font:inherit}#tripLibrary header button{background:#F6CFD0;color:#15271d;font-size:21px}#tripLibrary details{padding:12px 0;border-top:1px solid #a7bcca}#tripLibrary summary{cursor:pointer;font-weight:600}#tripLibrary details p{white-space:pre-wrap;overflow-wrap:anywhere}#tripLibrary details button{margin-right:8px}.importTrip{position:relative;display:inline-block}.importTrip input{position:absolute;inset:0;opacity:0;width:100%;cursor:pointer}.importTrip:focus-within{outline:2px solid #214973}.saveTrip{float:right;font-size:14px}
+
+.landing header {
+  min-height: 52px;
+  border: 1px solid transparent;
+  border-radius: 24px;
+  transition: background-color .22s ease, border-color .22s ease, box-shadow .22s ease;
+}
+.landing header.is-floating {
+  border-color: #ffffff38;
+  background-color: #17251acf;
+  backdrop-filter: blur(18px) saturate(1.25);
+  box-shadow: 0 8px 28px #0005;
+}
+.landing header.is-floating strong { margin-inline-start: 10px; }
+.landing header.is-floating .explore { margin-inline-end: 6px; }
+.landing header.is-floating nav { background: #f3f7e9c9; }
+.landing footer { padding: 16px 0 0; }
+.landing nav button { border-radius: 99px; }
+
+button, .importTrip {
+  transition: translate .18s ease, filter .18s ease, box-shadow .18s ease;
+}
+@media (hover: hover) {
+  button:not(:disabled):hover:not(:active), .importTrip:hover:not(:active) {
+    translate: 0 -2px;
+    filter: brightness(1.12);
+    box-shadow: 0 5px 14px #0004;
+  }
+  .landing nav button:hover { background-color: #dfe6d8; }
+  .tile:hover img { transform: scale(1.06); }
+}
+button:not(:disabled):active, .importTrip:active { translate: 0 1px; }
+button:focus-visible { outline: 2px solid #76b5ff; outline-offset: 3px; }
+
+@media (max-width: 720px) {
+  .landing header { display: grid; grid-template-columns: minmax(0,1fr) auto; padding-block: 4px; }
+  .landing header nav { grid-column: 1 / -1; justify-self: center; }
+  .landing .tile { padding: 8px; }
+  .tile small { letter-spacing: .06em; overflow-wrap: anywhere; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  button, .importTrip, .landing header, .tile img { transition: none; }
+  button:not(:disabled):is(:hover,:active), .importTrip:is(:hover,:active) { translate: none; }
+  .tile:hover img { transform: none; }
+}
+
+/* responsive interaction layer */
+html { scroll-padding-top: 88px; }
+.landing { padding-left: max(5vw, env(safe-area-inset-left)); padding-right: max(5vw, env(safe-area-inset-right)); padding-bottom: calc(36px + env(safe-area-inset-bottom)); }
+.landing > header { top: max(12px, env(safe-area-inset-top)); }
+button, .importTrip { touch-action: manipulation; }
+.landing button:not(:disabled):active { filter: brightness(.92); }
+dialog { overscroll-behavior-y: contain; }
+@media (max-width: 720px) {
+  html { scroll-padding-top: 112px; }
+  .landing { padding-bottom: calc(28px + env(safe-area-inset-bottom)); }
+  .landing button:not(.tile) { min-height: 44px; }
+  .landing nav button { padding-inline: clamp(9px, 3vw, 14px); font-size: clamp(13px, 3.2vw, 14px); }
+  .hero { min-height: max(350px, calc(72svh - 64px)); }
+  #tripBuilder input, #tripBuilder select { font-size: 16px; }
+}
+@media (max-width: 380px) {
+  .landing nav { width: 100%; justify-content: center; }
+  .landing nav button { padding-inline: 8px; }
+  .hero h2 { font-size: 22px; }
+  .actions { flex-direction: column; width: min(100%, 280px); }
+  .actions button { width: 100%; }
+}
+@media (max-width: 480px) {
+  #strip { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .destination-controls { gap: 8px; }
+  .destination-controls button { max-width: 100%; }
+  dialog#tripBuilder { padding: 16px; }
+  dialog#tripBuilder .fields { grid-template-columns: minmax(0, 1fr); }
+}
+@media (min-width: 721px) and (max-width: 1100px) {
+  .landing { padding-inline: clamp(24px, 4vw, 56px); }
+  .landing nav button { padding-inline: clamp(11px, 1.6vw, 18px); }
+}
+#brand-orbit {
+  display: block;
+  position: relative;
+  flex: 0 0 68px;
+  height: 44px;
+}
+#brand-orbit > .brand-avatar {
+  position: absolute;
+  inset: 0;
+  margin: auto;
+}
+#brand-orbit .orbit-image { outline: 1px solid #ffffff70; outline-offset: -1px; border-radius: 50%; }
+@media (max-width: 420px) {
+  #brand-orbit { flex-basis: 51px; height: 40px; }
+  #brand-orbit .brand-avatar { width: 22px; height: 22px; }
+}
+
+@media (721px <= width <= 880px) {
+  .landing nav { position: static; transform: none; }
+  .landing nav button { padding-inline: 11px; }
+}
